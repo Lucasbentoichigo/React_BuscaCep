@@ -59,7 +59,7 @@ export default function App() {
       </TouchableOpacity>
 
       {loading && <ActivityIndicator size="large" color="#1565C0" style={{ marginTop: 24 }} />}
-
+            
       {endereco && (
         <View style={styles.resultado}>
           <Text style={styles.item}>CEP: {endereco.cep}</Text>
